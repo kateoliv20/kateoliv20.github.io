@@ -1,0 +1,6 @@
+url: "https://kateoliv20.github.io"
+
+show_downlaods: False 
+
+markdown: kramdown 
+highlighter: rouge 
